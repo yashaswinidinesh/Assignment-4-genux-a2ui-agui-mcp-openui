@@ -7,7 +7,9 @@ One self-contained, runnable Colab notebook progressively demonstrating the
 generative-UI (GenUX) stack, each concept shown across the same **4 modes**:
 **static**, **declarative**, **open-ended**, and **mixed/hybrid**.
 
-🔗 **[Open the notebook in Google Colab](https://colab.research.google.com/github/yashaswinidinesh/Assignment-4-genux-a2ui-agui-mcp-openui/blob/main/Assignment4_GenUX_Demo.ipynb)**
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yashaswinidinesh/Assignment-4-genux-a2ui-agui-mcp-openui/blob/main/Assignment4_GenUX_Demo.ipynb)
+
+🔗 Direct link: https://colab.research.google.com/github/yashaswinidinesh/Assignment-4-genux-a2ui-agui-mcp-openui/blob/main/Assignment4_GenUX_Demo.ipynb
 
 🎥 **YouTube link:** _[paste your single walkthrough video link here]_
 
