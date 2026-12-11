@@ -11,7 +11,7 @@ generative-UI (GenUX) stack, each concept shown across the same **4 modes**:
 
 🔗 Direct link: https://colab.research.google.com/github/yashaswinidinesh/Assignment-4-genux-a2ui-agui-mcp-openui/blob/main/Assignment4_GenUX_Demo.ipynb
 
-🎥 **YouTube link:** _[paste your single walkthrough video link here]_
+🎥 **Video:** [Watch the demo](https://drive.google.com/file/d/1Ag1H8tp4ACvNkJ5tZEaMGJ3yL-Z81RLQ/view?usp=share_link)
 
 Reference used for the GenUX taxonomy/terminology: [dlmastery/simple-coding-harness/genui](https://github.com/dlmastery/simple-coding-harness/tree/main/genui).
 
